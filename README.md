@@ -18,7 +18,8 @@ UnattendedWinstall leverages Microsoft's [Answer Files](https://learn.microsoft.
 
 ### Versions
 
-[![Version 3 Release (Latest)](https://img.shields.io/badge/Version-3.0.0%20Latest-0078D4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/memstechtips/UnattendedWinstall/releases/tag/v3.0.0)
+[![Version 4 Release (Latest)](https://img.shields.io/badge/Version-4.0.0%20Latest-0078D4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/memstechtips/UnattendedWinstall/releases/tag/v4.0.0)
+[![Version 3 Release](https://img.shields.io/badge/Version-3.0.0-0078D4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/memstechtips/UnattendedWinstall/releases/tag/v3.0.0)
 [![Version 2 Release](https://img.shields.io/badge/Version-2.1.0-0078D4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/memstechtips/UnattendedWinstall/releases/tag/v2.1.0)
 [![Version 1 Release](https://img.shields.io/badge/Version-1.0.0-FFA500?style=for-the-badge&logo=github&logoColor=white)](https://github.com/memstechtips/UnattendedWinstall/releases/tag/v1.0.0)
 
